@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "IFPDI"
+		},
+		{
+			"path": "IFPDI\\pictures"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "IFPDI"
+	}
+}

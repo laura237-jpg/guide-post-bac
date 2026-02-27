@@ -1,0 +1,84 @@
+* {
+	margin: 0px;
+	padding: 0px;
+}
+body {
+	background-image: url(pic9real.png);
+	background-repeat: no-repeat;
+	background-size: cover;
+	text-align: center;
+	font-family: Times New Roman;
+	font-size: 10px;
+}
+
+.logo img {
+    float: left;
+    width: 150px;
+    height: auto;
+    border-radius: 150%;
+    }
+h1 {
+	font-weight: bold;
+	text-align: center;
+	color: #463fb5;
+	padding: 20px 400px;
+	font-size: 25px;
+}
+h2 { 
+    font-weight: bold;
+    font-size: 20px;
+	text-align: center;
+	color: red;
+}
+
+.lion {
+	display: inline-block;
+		text-align: center;
+		margin-top: 10em;
+		background: rgba(255,255,255,0.7);
+		border-radius: 50px;
+		/*height: 500px;*/
+		width: 50%;
+		padding-bottom: 10px ;
+		padding: 50px; 
+
+}
+textarea{
+	width: 200px;
+	height: 70px;
+}
+div{
+	float: left;
+	padding: 
+}
+input[type="submit"]{
+	float: right;
+	background-color: rgba(255,12,200,0.7);
+	padding: 23px;
+	border-radius: 16px;
+	text-transform: uppercase;
+	font-size: 20px;
+	color: #fff;
+}
+input[type="submit"]:hover{
+	float: right;
+	transform: scale(1.5);
+}
+div input,textarea{
+	padding: 10px;
+	margin: 25px;
+}
+label{
+	/*display: inline-block;/*/
+	font-weight: bold;
+	font-size: 22px;
+
+}
+label:last-child{
+	margin-top: 0px;
+	
+}
+.back {
+	text-transform: uppercase;
+	text-decoration: none;
+}

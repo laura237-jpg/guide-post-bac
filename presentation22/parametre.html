@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="parametre.css">
+    <title>parametre</title>
+</head>
+     <!-- ..\  post -->
+<body>
+    <form name="paragraphe" action="..\donnees\DParametre.php" method="post">
+            <fieldset>
+        <header>
+            <center>
+                  
+                <h1>reglage des imperfections</h1>
+            </center>
+        </header>
+        <fieldset>
+            <legend>INFOS</legend><br />
+            <label for="langue">langue</label>
+            <select name="pays" id="pays">
+            <option value="france">Français </option>
+            <option value="france">Anglais</option>
+            <option value="espagne">Espagnole</option>
+            <option value="italie">Italie</option>
+            <option value="chine">Chinois</option>
+            <option value="japon">Japon</option>
+            </select><br /><br />
+
+            <label for="couleur_texte">couleur_texte</label><input type="color" name="couleur_texte"><br/><br/>
+            
+            <label for="police_texte">police_text</label><input type="number" name="police_text"><br/><br/>
+            <!--<label for="categorie">Categorie</label><br/>
+            <select>
+               
+            </select>-->
+       
+            <input type="submit" value="Enregistrer">
+            <input type="reset" value="Annuler">
+        </fieldset><br/>
+    </fieldset>
+    </form>
+
+</body>
+
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href=".css">
+    <title>AJOUT</title>
+</head>
+     <!-- ..\  post -->
+<body>
+    <form name="ajout" action="..\traitement\ecole.php" method="post">
+           
+        <header>
+            <center>
+                  
+                <h1>ajouter un ecole</h1>
+            </center>
+        </header>
+        <fieldset>
+         
+
+             <legend>INFOS</legend>
+            <label for="Id_ecoles">Id_ecoles</label><input type="text" name="Id_ecoles"><br/>
+            <label for="Nom">Nom</label><input type="text" name="nom"><br/>
+            <label for="Effectif">Effectif</label><input type="number" name="Effectif"><br/>
+            <label for="Localisation">Localisation</label><input type="text" name="Localisation"><br/><br/>
+
+            <input type="submit" name="submit" value="Enregistrer">
+            <input type="reset" value="Annuler">
+         </fieldset>
+      
+    </form>
+</body>
+
+</html>

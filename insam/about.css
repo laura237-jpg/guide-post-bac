@@ -1,0 +1,51 @@
+*{
+	margin: 0px;
+	padding: 5px;
+}
+body {
+	font-family: Times New Romans;
+	background-color: #a79595;
+	background-repeat: no-repeat;
+	background-size: cover;
+}
+.logo img {
+    float: left;
+    width: 150px;
+    height: auto;
+    border-radius: 150%;
+    }
+h1 {
+	font-weight: bold;
+	text-align: center;
+	color: #463fb5;
+}
+h2 { 
+    font-weight: bold;
+	text-align: center;
+	color: red;
+}
+
+p {
+	text-decoration: none;
+	text-shadow: transparent;
+	padding: 10px auto;
+}
+.paragraph {
+	font-size: 20px;
+	
+}
+h1 {
+	font-weight: bold;
+	text-align: center;
+}
+p {
+	text-decoration: none;
+	text-shadow: transparent;
+	padding: 10px auto;
+}
+.blanc {
+   color: #fff;
+}
+.back {
+	text-decoration: none;
+}

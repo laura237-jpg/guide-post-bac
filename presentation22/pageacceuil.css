@@ -1,0 +1,191 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+
+body {
+  background-image: url(16.jpg);
+  font-size: 4ex;
+  height: 100%;
+  color: rgb(240, 235, 235);
+  background-size: cover;
+ 
+  background-repeat: no-repeat; 
+}
+
+#background{
+  
+    background-color: rgba(0,0,0,0.5);
+ height: 44rem;
+
+}
+
+header {
+    color: rgb(248, 248, 248);
+    margin: 0px;
+    padding: 0px;
+
+}
+
+
+
+#I1{
+    float: right;
+    max-width: 35px;
+}
+
+.submenu {
+    display: none;
+}
+
+nav>ul::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+nav a {
+    display: inline-block;
+    text-decoration: none;
+}
+
+nav {
+    background-color:solid #888;
+    background-color: rgb(5, 116, 73);
+    height: 40px;
+}
+
+
+#l1 .submenu {
+    background-color: rgb(230, 100, 40);
+    width: 250px;
+}
+
+#l2 .submenu {
+    background-color: rgb(000, 160, 240);
+    width: 250px;
+}
+
+#l3 .submenu {
+    background-color: rgb(250, 215, 100);
+    width: 250px;
+}
+
+
+#l1:hover {
+    border-top: 5px solid #26e426;
+    background-color: rgba(228, 77, 38, 0.15);
+}
+
+#l2:hover {
+    border-top: 5px solid #0070bb;
+    background-color: rgba(241, 211, 79, 0.15);
+}
+
+#l3:hover {
+    border-top: 5px solid #888;
+    background-color: rgba(220, 220, 220, 0.15);
+}
+
+nav ul{
+    font-size: 3ex;
+    color: white;   
+}
+
+nav li:hover .submenu {
+    display: inline-block;
+    position: absolute;
+    left: -3px;
+    padding: 0px;
+    
+   
+}
+
+.submenu li {
+    border-bottom: 1px solid #CCC;
+}
+
+.submenu li a {
+    padding: 0px 0px;
+    font-size: 18px;
+    color: #ffffff;
+    width: 200px;
+}
+
+nav>ul>li {
+    float: left;
+    position: relative;
+    width: 200px;
+}
+
+nav li {
+   
+    color: white;
+    text-align: center;
+    border-left: 1px white solid;
+    border-right: 1px white solid;
+    line-height: 45px;
+    list-style: none;
+}
+
+nav li a {
+    color: white;
+    text-decoration: none;
+    display: block;
+    background-color: rgb(5, 102, 66);
+    
+}
+
+nav li a:hover {
+    background-color: #2b69db;
+    color: #ebebea;
+}
+
+footer{
+    background-color: #000;
+    height: 70%;
+    width: 100%;
+  
+}
+.footer-text{
+    color: white;
+    position: relative;
+    text-align: center;
+    top: 20%;
+}
+
+div{
+    position: center;
+    color: rgb(247, 239, 239);
+}
+
+.ajouter{
+    width: 180px;
+    height: 35px;
+    border: 1px solid black;
+    background: rgb(12, 166, 226);
+    text-align: center;
+    border-radius: 10px;
+    float: right;
+}
+
+.block a{
+    text-decoration: none;
+    color: rgb(167, 162, 162);
+}
+
+.block a:hover{
+    color: blue;
+}
+
+.ajouter:hover{
+    background: rgb(109, 107, 107);
+}
+
+label{
+    color: #26e426;
+}
+class{
+    color: #2b69db;
+    background-color: #26e426;
+}

@@ -1,0 +1,26 @@
+ body{
+    background-image: url(soutenance2.JPG);
+    background-repeat: no-repeat;
+    background-size: cover;  
+    background-position: center;
+    font-size: 25px
+   
+}
+fieldset{
+    border-color: blue;   
+    border: 2px dotted; 
+    
+}
+header{
+color: rgb(8, 30, 236);
+}
+
+form {
+    margin: 0 auto;
+    width: 600px;
+    padding: 1em;
+    border: 1px solid #ccc;
+    border-radius: 1em;
+    background: rgb(213, 219, 221);
+    position: relative;
+}

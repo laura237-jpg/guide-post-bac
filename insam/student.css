@@ -1,0 +1,43 @@
+* {
+	margin: 0px;
+	padding: 0px;
+}
+body {
+	background-image: url(pic20real.png);
+	background-repeat: no-repeat;
+	background-size: cover;
+	text-align: center;
+	font-family: Times New Roman;
+	font-size: 25px;
+}
+.registration {
+	display: inline-block;
+		text-align: center;
+		margin-top: 10em;
+		background: rgba(255,255,255,0.7);
+		padding-bottom: 2px ;
+		padding: 5px;
+		border: 2px solid; 
+
+}
+div {
+	display: inline-block;
+	border: 2px solid #00bcd4;
+	border-radius: 20px;
+	background: #8bc34a;
+	margin: 50px;
+	padding: 20px 0px 0px 0px;
+	padding-bottom: 12px;
+    width: 55%;
+    height: 470px;
+}
+input[type="submit"]{
+	float: right;
+	background-color: #4caf50;
+	padding: 13px;
+	border-radius: 16px;
+	text-transform: uppercase;
+	font-size: 20px;
+	color: #fff;
+	}
+

@@ -1,0 +1,76 @@
+<h2> 
+         LESSONS ON SOFTWARE ENGINEERING:
+       </h2>
+       <div class="lessons">
+         <ul>
+           <li><a href="#">Introduction to Software</a></li>
+           <li><a href="#">Algorithm</a></li>
+           <li><a href="#">Basic Environment</a></li>
+           <li><a href="#">Pascal Programming</a></li>
+           <li><a href="#">C Programming</a></li>
+           <li><a href="#">C++ Programming(OOP)</a></li>
+           <li><a href="#">HTML</a></li>
+           <li><a href="#">CSS</a></li>
+           <li><a href="#">JavaScript</a></li>
+           <li><a href="#">PHP</a></li>
+           <li><a href="#">Python</a></li>
+           <li><a href="#">Visual Basic</a></li>
+           <li><a href="#">Installation and Maintenant</a></li>
+           <li><a href="#">Operating System</a></li>
+           <li><a href="#">Networking</a></li>
+           <li><a href="#">processor Management</a></li>
+           <li><a href="#">Memory Management</a></li>
+           <li><a href="#">Computer Architecture</a></li>
+           <li><a href="#">Hardware Devices</a></li>
+           <li><a href="#">The OSI Model</a></li>
+           <li><a href="#">TCP/IP Model</a></li>
+         </ul>
+       </div>
+       <div class="brief">
+        
+       </div>
+
+
+       .search{
+    float: center;
+  border-radius: 6px;
+  text-transform: none;
+  font-size: 20px;
+}
+.lessons{
+    position: fixed;
+  
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+  
+    z-index: 1000;
+}
+.lessons ul{
+    list-style: none;
+}
+.lessons ul li{
+    position: relative;
+    float: left;
+}
+.lessons ul li a{
+    font-size: 20px;
+    padding: 20px;
+    color: #333;
+    display: block;
+    color: #fff;
+    border: 1px solid #fff;
+    border-radius: 10px;
+    padding: 10px 25px;
+    background-color: rgb(87, 80, 86);
+    justify-content: space-between;
+    padding-bottom: 20px;
+    padding: 10px;
+    margin-top: 10px;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+.lessons ul li a:hover{
+    background: #ffff;
+    color: rgb(14, 10, 10);
